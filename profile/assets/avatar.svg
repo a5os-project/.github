@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>A5 at dusk</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0b0c21"/>
+      <stop offset=".48" stop-color="#231c3d"/>
+      <stop offset=".74" stop-color="#763751"/>
+      <stop offset=".89" stop-color="#ff7553"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff9656" stop-opacity=".85"/>
+      <stop offset=".55" stop-color="#ff6548" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#ff6047" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffe392"/>
+      <stop offset=".5" stop-color="#ff7850"/>
+      <stop offset="1" stop-color="#f03a40"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H512V512H0Z"/>
+  <circle fill="url(#glow)" cx="260" cy="451" r="205"/>
+  <circle fill="url(#sun)" cx="260" cy="412" r="65"/>
+  <path fill="#48243f" d="M0 351 64 375 110 359 171 392 199 400 234 420 300 430 369 386 401 382 469 347 512 356V512H0Z"/>
+  <path fill="#251932" d="M0 342 52 366 99 389 132 391 187 420 219 425 247 411 278 382 304 412 351 427 424 394 466 369 512 365V512H0Z"/>
+  <path fill="#110f23" d="M0 370 65 392 106 417 150 422 212 454 276 460 338 441 382 414 423 409 469 382 512 369V512H0Z"/>
+  <g transform="translate(256 213) scale(4.85) translate(-103.5 -28.5)">
+    <path fill="#fff5ec" fill-rule="evenodd" d="M68 46 83 10H92L107 46H98L95 38H80L77 46ZM82.5 31H92.5L87.5 18Z"/>
+    <path fill="#ff8758" d="M112 10H137V17H119L118 23C131 20 139 24 139 34 139 49 118 51 108 42L113 36C118 41 131 42 131 34 131 28 122 27 116 31L110 28Z"/>
+  </g>
+</svg>
